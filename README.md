@@ -4,7 +4,7 @@
 ---
 
 ### Quick facts
-- 🏦 **Now:** Systems Developer, Data & AI @ SpareBank 1 Finans Østlandet
+- 🏦 **Now:** Systems Developer Data & AI @ SpareBank 1 Finans Østlandet
 - 🧠 **Previously:** Frontend lead (but also working across the stack) on **[Trustpulse](https://trustpulse.no/)**. a SaaS product with 700+ users at various companies like Digdir & Altinn, Tine and other international companies.
 - 🎓 **Fun fact:** I hold a Norwegian trade certificate(*fagbrev*) in IT development, combining two years of formal education with a two-year industry apprenticeship. I Passed with the top grade.
 - 📡 I've built some cool stuff in the past, like Bluetooth (BLE) + MapBox apps for power-line technicians, and ticketing and seating solutions with Stripe & Vipps for sports clubs and MUUUCH MORE. Currently building more agents and AI stuff.
