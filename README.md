@@ -7,7 +7,7 @@
 - 🏦 **Now:** Systems Developer, Data & AI @ SpareBank 1 Finans Østlandet
 - 🧠 **Previously:** Frontend lead (but also working across the stack) on **[Trustpulse](https://trustpulse.no/)**. a SaaS product with 700+ users at various companies like Digdir & Altinn, Tine and other international companies.
 - 🎓 **Fun fact:** I hold a Norwegian trade certificate(*fagbrev*) in IT development, combining two years of formal education with a two-year industry apprenticeship. I Passed with the top grade.
-- 📡 I've built some cool stuff in the past, like Bluetooth (BLE) + MapBox apps for power-line technicians, and ticketing and seating solutions with Stripe & Vipps for sports clubs. Currently building more agents and AI stuff.
+- 📡 I've built some cool stuff in the past, like Bluetooth (BLE) + MapBox apps for power-line technicians, and ticketing and seating solutions with Stripe & Vipps for sports clubs and MUUUCH MORE. Currently building more agents and AI stuff.
 - 🤖 Currently into deeper understanding AI under the hood and DSA.
 - 🎱 When I'm not working or coding, i like being out and about, social or with my dog.
 
@@ -18,6 +18,7 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-6BA539?style=flat&logo=openapiinitiative&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/☁️_Azure-0078D4?style=flat)
