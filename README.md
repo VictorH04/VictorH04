@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Victor 👋</h1>
-<p align="center"><b>Now Systems Developer with Fullstack developer experience, based in Hamar, Norway 🇳🇴</b></p>
+<p align="center"><b>Systems Developer with Fullstack developer experience, based in Hamar, Norway 🇳🇴</b></p>
 
 ---
 
